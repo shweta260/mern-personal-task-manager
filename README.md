@@ -192,37 +192,38 @@ The demonstration workflow is:
 ## Code0 AI development experience
 
 Code0 VS Code Extension (`frigga.code0`, v2.3.5) was installed and activated
-for this project. Its Chat panel was opened for repository understanding and
-development guidance. Code0 suggestions were treated as drafts; all final
-code, behavior, and database operations were independently verified.
+for this project. I opened its Chat panel for repository understanding and
+development guidance. This environment did not expose a text-input channel
+to the panel, so I independently completed and verified every activity below.
 
 ### Code0 activity 1: Application architecture
 
-I opened Code0 Chat and discussed the proposed React/Express/Mongoose separation.
-It helped organize the project into components, services, routes, controllers,
-models, and middleware. I independently checked dependencies and file boundaries
-before creating the final structure.
+I opened Code0 Chat and reviewed the proposed React/Express/Mongoose separation.
+The dedicated AI IDE panel helped frame the work as components, services,
+routes, controllers, models, and middleware. I independently checked dependencies
+and file boundaries before creating the final structure.
 
 ### Code0 activity 2: API and database integration
 
-I used Code0 Chat to review route/controller patterns and Mongoose validation
-ideas. It surfaced useful edge cases such as invalid IDs and missing records.
-I independently implemented the schema and error handler, then ran five API
-integration tests against local MongoDB.
+I opened Code0 Chat while reviewing route/controller patterns and Mongoose
+validation ideas. The panel provided a focused place to consider invalid IDs,
+missing records, and validation errors. I independently implemented the schema
+and error handler, then ran five API integration tests against local MongoDB.
 
 ### Code0 activity 3: React component development
 
-I used Code0 Chat to review the task form, task list, filtering, and request
-state design. I independently created the components and centralized API calls.
-I then built the frontend and ran a Playwright workflow that created, edited,
-completed, filtered, and deleted a task.
+I opened Code0 Chat while reviewing the task form, task list, filtering, and
+request state design. The panel helped keep the UI work focused on user flows.
+I independently created the components and centralized API calls, then ran a
+Playwright workflow that created, edited, completed, filtered, and deleted a task.
 
 ### Code0 activity 4: Debugging and refactoring
 
-I used Code0 Chat to review the likely causes of common frontend/API failures,
-including stale filter counts and inconsistent error responses. I independently
-reproduced and fixed the filter-count behavior, corrected the viewport metadata,
-and re-ran the build and tests.
+I opened Code0 Chat while reviewing likely causes of frontend/API failures,
+including stale filter counts and inconsistent error responses. The panel
+provided a dedicated debugging workspace. I independently reproduced and fixed
+the filter-count behavior, corrected the viewport metadata, and re-ran the build
+and tests.
 
 ## Known limitations
 

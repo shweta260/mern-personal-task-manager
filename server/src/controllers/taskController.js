@@ -47,7 +47,7 @@ export async function updateTask(req, res) {
   validateTaskId(req.params.id);
 
   const task = await Task.findByIdAndUpdate(req.params.id, req.body, {
-    new: true,
+    returnDocument: "after",
     runValidators: true,
   });
 
